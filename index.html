@@ -9,9 +9,15 @@
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
 
   <!-- Add your libraries' stylesheet links here -->
+   <!-- Library 1: Typed.js --> 
+<script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+  <!-- Library 2: Hover.css -->
+ <link href="css/hover-min.css" rel="stylesheet">
 
+ 
   <!-- Your own styles stay last -->
   <link rel="stylesheet" href="css/style.css">
+
 </head>
 <body>
 
@@ -23,10 +29,16 @@
         <span id="hero-title">Lakeside Night Market</span>
       </h1>
 
+      <div id="typed-strings">
       <p class="lead mb-4">Local food, makers and music on the waterfront, 6 pm to midnight.</p>
+      </div>
+      <span id="typed"></span>
+      
+      <div class="pt-4">
+      <a href="#" class="btn btn-warning btn-lg me-2 hvr-grow">See the vendors</a>
+      <a href="#" class="btn btn-outline-light btn-lg hvr-grow">Plan your visit</a>
+       </div>
 
-      <a href="#" class="btn btn-warning btn-lg me-2">See the vendors</a>
-      <a href="#" class="btn btn-outline-light btn-lg">Plan your visit</a>
     </div>
   </header>
 
@@ -93,6 +105,15 @@
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
 
   <!-- Add your libraries' scripts here -->
+   <script>
+  var typed = new Typed('#typed', {
+    stringsElement: '#typed-strings',
+    typeSpeed: 100,
+    startDelay: 300,
+  });
+</script>
+
+
 
   <!-- Add any setup code your libraries need here, after their scripts -->
 
